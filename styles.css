@@ -1,3 +1,49 @@
 /* Your Styles Here */
-body{
+body {
+    display: flex;
+    flex-direction: column;   
+    align-items: center;      
+    justify-content: center;  
+    min-height: 100vh;
 }
+
+img {
+    width: 200px;
+    height: 190px;
+}
+
+button {
+  background-color: #B2BFDC;
+  border: 3px solid white;
+  border-radius: 10px;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+#moreText {
+    display: none;
+    margin-top: 9px;
+    text-align: center;
+}
+
+p {
+  background-color: #30004d;
+  border: 3px solid white;
+  border-radius: 10px;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+
